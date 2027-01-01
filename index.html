@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GalleryX</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <nav id="top">
+        <h1>Gallery<span>X</span></h1>
+        <a href="#collection">Collection ↓</a>
+    </nav>
+
+    <hr>
+
+    <main>
+
+        <section class="section1">
+            <div class="div1">
+                <p>COLLECTION 01 / LANDSCAPE</p>
+                <h1>Still places.</h1>
+            </div>
+
+            <p>A small study in colour, distance and quiet.</p>
+        </section>
+
+        <section class="section2" id="collection">
+
+            <div class="div2">
+                <div class="filters">
+                    <button id="all" class="active">All</button>
+                    <button id="desert">Desert</button>
+                    <button id="coast">Coast</button>
+                    <button id="mountains">Mountains</button>
+                </div>
+
+                <p id="imageCount">6 images</p>
+            </div>
+
+            <div class="div3">
+
+                <button class="gallery" data-category="desert">
+                    <img src="assets/galleryx-dunes-at-dusk.svg"
+                         alt="Desert dunes beneath a setting sun">
+
+                    <div class="caption">
+                        <h3>Dunes at dusk</h3>
+                        <p>Desert</p>
+                    </div>
+                </button>
+
+                <button class="gallery" data-category="coast">
+                    <img src="assets/galleryx-quiet-coast.svg"
+                         alt="A quiet blue coastline">
+
+                    <div class="caption">
+                        <h3>Quiet coast</h3>
+                        <p>Coast</p>
+                    </div>
+                </button>
+
+                <button class="gallery" data-category="mountains">
+                    <img src="assets/galleryx-forest-light.svg"
+                         alt="Green mountain peaks">
+
+                    <div class="caption">
+                        <h3>Forest light</h3>
+                        <p>Mountains</p>
+                    </div>
+                </button>
+
+                <button class="gallery" data-category="mountains">
+                    <img src="assets/galleryx-blue-ridgeline.svg"
+                         alt="Blue mountain ridges">
+
+                    <div class="caption">
+                        <h3>Blue ridgeline</h3>
+                        <p>Mountains</p>
+                    </div>
+                </button>
+
+                <button class="gallery" data-category="desert">
+                    <img src="assets/galleryx-salt-flats.svg"
+                         alt="Salt flats extending towards the horizon">
+
+                    <div class="caption">
+                        <h3>Salt flats</h3>
+                        <p>Desert</p>
+                    </div>
+                </button>
+
+                <button class="gallery" data-category="mountains">
+                    <img src="assets/galleryx-highland-sun.svg"
+                         alt="Highlands beneath a golden sun">
+
+                    <div class="caption">
+                        <h3>Highland sun</h3>
+                        <p>Mountains</p>
+                    </div>
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <div>
+            <h1>Gallery<span>X</span></h1>
+            <p>Built by Nzeh-Okpaheya Ogar Oko</p>
+            <p>CodeAlpha Frontend Development</p>
+        </div>
+
+        <a href="#top">Back to top ↑</a>
+    </footer>
+
+
+    <!-- IMAGE VIEWER -->
+
+    <dialog id="lightbox">
+
+        <div class="div4">
+            <p id="position"></p>
+            <button id="close">Close ×</button>
+        </div>
+
+        <div class="div5">
+            <button id="previous">←</button>
+
+            <img id="largeImage" alt="">
+
+            <button id="next">→</button>
+        </div>
+
+        <div class="div6">
+            <h2 id="imageTitle"></h2>
+            <p id="imageCategory"></p>
+        </div>
+
+    </dialog>
+
+</body>
+</html>
